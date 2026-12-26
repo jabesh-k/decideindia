@@ -1,0 +1,13 @@
+{
+  "login": "Sign in",
+  "join": "Create account",
+  "email": "Email address",
+  "password": "Password",
+  "name": "Public display name",
+  "locality": "Neighbourhood",
+  "forgot": "Forgot password?",
+  "sent": "Check your inbox and follow the link to continue.",
+  "reset": "Reset password",
+  "onboard": "Your Decide India profile",
+  "invalid": "Enter a valid email and at least 8 password characters."
+}

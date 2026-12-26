@@ -1,0 +1,9 @@
+# Example only. Copy required values into the hosting dashboard, leave unused keys out.
+DC_BACKEND=supabase
+DC_DEMO=true
+NEXT_PUBLIC_APP_URL=https://decideindia.itsjabesh.com
+NEXT_PUBLIC_SUPABASE_URL=https://pyugqaszwwfpkdjlfedi.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_X3D2r3ZsUta0jvptHDOdBw_CFknfse
+SUPABASE_SERVICE_ROLE_KEY=
+DC_ADMIN_UID=
+# See README.md for optional provider configuration. No credentials are included.

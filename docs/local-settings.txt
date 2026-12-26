@@ -1,0 +1,3 @@
+DC_BACKEND=local
+DC_DEMO=true
+NEXT_PUBLIC_APP_URL=http://127.0.0.1:3000

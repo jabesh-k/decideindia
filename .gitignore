@@ -1,0 +1,15 @@
+node_modules
+.next
+.env*
+!.env.example
+.data
+.local
+out
+tsconfig.tsbuildinfo
+playwright-report
+.DS_Store
+!.env.hostinger.example
+test-results/
+
+Decide-India-Preview.html
+.stage/

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "Wards",
+    "name": "Wards",
+    "ta": "வார்டுகள்",
+    "source": "Transparent Chennai / DataMeet",
+    "date": "undated",
+    "url": "https://github.com/datameet/Municipal_Spatial_Data/tree/master/Chennai",
+    "license": "CC BY-SA 2.5 India",
+    "city": "chennai"
+  },
+  {
+    "file": "Zones",
+    "name": "Zones",
+    "ta": "மண்டலங்கள்",
+    "source": "Transparent Chennai / DataMeet",
+    "date": "undated",
+    "url": "https://github.com/datameet/Municipal_Spatial_Data/tree/master/Chennai",
+    "license": "CC BY-SA 2.5 India",
+    "city": "chennai"
+  }
+]
