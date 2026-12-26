@@ -4,7 +4,8 @@
 
 A five-city participatory budgeting pilot built from Decide Chennai V1. The app contains Chennai, Mumbai, Bengaluru, Kolkata and Delhi. It starts in demo mode. Sample proposals, events, money and certificates have no official standing.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/13d031e6-77a5-42fe-abec-074e07ad04e3" />
+<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/77f8f815-b964-4966-94c5-eba3e57a8a03" />
+
 
 
 
